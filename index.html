@@ -1,253 +1,163 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sujay Kethineni — Portfolio</title>
-<meta name="description" content="Portfolio of Sujay Kethineni — finance, reinsurance, investments, and equity research." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujay Kethineni | Finance, Rutgers Business School</title>
+<meta name="description" content="Sujay Kethineni is a finance student at Rutgers Business School with three summers in multinational operations at Starr Insurance.">
+<meta property="og:title" content="Sujay Kethineni">
+<meta property="og:description" content="Finance student at Rutgers Business School. Three summers in multinational operations at Starr Insurance.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfolio.d4wgs.xyz/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%239b1c31' width='100' height='100'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>SK</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='black' width='100' height='100'/><text x='50' y='62' font-size='60' text-anchor='middle' fill='%23e11d48'>SK</text></svg>">
-<script defer src="script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
-<div class="scanlines" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 13h20"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 4 3 5-7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 4 1 9.5 12 15l11-5.5ZM5 12v5c3 3 11 3 14 0v-5M23 9.5V16"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7L22 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s8-7 8-13a8 8 0 0 0-16 0c0 6 8 13 8 13Z"/><circle cx="12" cy="9" r="3"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-2v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2ZM12 6v15"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 4a4 4 0 0 1 0 8M18 14.5a7 7 0 0 1 4 6.5"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24"><path d="M7 12c3-6 11-6 15 0-4 6-12 6-15 0ZM7 12 2 7v10ZM17 11h.01"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="container">
-  <nav class="nav">
-    <a class="brand" href="#top" aria-label="Home">SK</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <ul class="nav-items">
-      <li><a href="#about">About</a></li>
+<header class="top">
+  <nav aria-label="Main">
+    <a class="brand" href="#main">Sujay Kethineni</a>
+    <ul>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#extracurricular">Activities</a></li>
-      <li><a href="#education">Education & Skills</a></li>
-      <li><a href="#interests">Interests</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-<main id="top" class="container">
-
-  <section id="hero" class="hero reveal">
-    <div class="hero-text">
-      <h1><span class="accent">Sujay</span> Kethineni</h1>
-      <p class="tag">Investment Management · Equity Research · Finance</p>
-      <div class="cta">
-        <a href="#contact" class="btn primary"><span class="btn-icon">✉</span> Get in Touch</a>
-        <a href="https://www.linkedin.com/in/sujaykethineni" target="_blank" rel="noopener" class="btn ghost"><span class="btn-icon">in</span> LinkedIn</a>
-      </div>
-    </div>
-    <div class="ticker" aria-label="Market-style ticker">
-      <div class="ticker-track" id="tickerTrack"></div>
+<main id="main">
+  <section class="intro">
+    <h1>Sujay Kethineni</h1>
+    <p>Finance student at Rutgers Business School, graduating May 2027.</p>
+    <p>Three summers at Starr Insurance working on FX cash, reconciliation and Excel automation.</p>
+    <div class="actions">
+      <a class="btn" href="Sujay-Kethineni-Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>Download resume</a>
+      <a href="https://www.linkedin.com/in/sujaykethineni" target="_blank" rel="noopener"><img src="images/linkedin.png" alt="">LinkedIn</a>
     </div>
   </section>
 
-  <section id="about" class="card reveal">
-    <h2>About</h2>
-    <div class="section-body">
-      <ul class="quickfacts">
-        <li>📍 Green Brook, NJ</li>
-        <li>🎓 B.S. Finance @ Rutgers Business School — Expected May 2027</li>
-        <li>💼 Incoming Intern @ Starr Insurance, Summer 2026</li>
+  <section id="experience">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>Experience</h2>
+    <article id="starr">
+      <header>
+        <span class="logo"><img src="images/starr.png" alt=""></span>
+        <div><h3>Starr Insurance</h3><p class="sub">New York, NY</p></div>
+        <p class="when">Three summers</p>
+      </header>
+      <h4 id="starr-2026">Multinational Operations Intern <span class="when">Jun – Aug 2026</span></h4>
+      <ul>
+        <li>Validated <b>$83.4M+</b> in daily FX cash positions across USD, EUR, GBP and JPY.</li>
+        <li>Cut manual processing time <b>29%</b> by building an Excel VBA macro for the daily FX cash reconciliation.</li>
+        <li>Resolved <b>100+ cash breaks</b> in a data system migration, tracing each with the Cash Manager and analysts.</li>
+        <li>Produced daily and monthly cash reports for the Multinational Management Team.</li>
       </ul>
-      <ul class="about-list">
-        <li><strong>Clubs:</strong>Rutgers Finance Society, Investment Bankers of Rutgers, Rutgers Corporate Finance Society, Kappa Sigma Fraternity</li>
-        <li><strong>Relevant Coursework:</strong> Investment Analysis, Corporate Finance, Financial Management, Operations Management, Management Information Systems</li>
+      <h4 id="starr-2025">Multinational Operations Intern <span class="when">Jun – Sep 2025</span></h4>
+      <ul>
+        <li>Traced payment slip data to identify and reallocate <b>$50M+</b> in unidentified premium.</li>
+        <li>Built VBA macros with internal AI tools that automated <b>16 recurring underwriting tasks</b>.</li>
+        <li>Automated reinsurer capital allocation in Excel VBA, reducing errors and rework.</li>
+        <li>Earned a one-month extension to finish an automation project that shortened underwriting workflows.</li>
       </ul>
-    </div>
-  </section>
-
-  <section id="experience" class="reveal">
-    <h2>Experience</h2>
-    <div class="section-body">
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <div class="timeline-header">
-            <h3>Investments Intern</h3>
-            <span class="company">Private Investment Sub-Fund</span>
-            <span class="period">Mar. 2025 – Present</span>
-          </div>
-          <ul class="timeline-content">
-            <li>Allocated and managed a $50K sub-fund, driving 20%+ growth through active management</li>
-            <li>Constructed DCF and Comps models to evaluate equity investments across 3 sectors</li>
-            <li>Implemented tax strategies including loss harvesting and deferral planning, generating $40K+ in savings</li>
-            <li>Monitored macroeconomic indicators including Fed policy and yield curves to adapt portfolio positioning</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-header">
-            <h3>Multinational Operations Intern</h3>
-            <span class="company">Starr Insurance</span>
-            <span class="period">Jun. 2025 – Aug. 2025</span>
-          </div>
-          <ul class="timeline-content">
-            <li>Developed Excel-based risk tracking reports for senior underwriters across a $900M+ portfolio</li>
-            <li>Automated reinsurer capital allocation of $7M using Excel VBA, reducing manual processing time</li>
-            <li>Entered payment slip data to reallocate over $100M in unidentified premium in Q2</li>
-            <li>Internship extended from 8 to 11 weeks to complete a project redesigning the underwriting workflow</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-header">
-            <h3>Multinational Operations Intern</h3>
-            <span class="company">Starr Insurance</span>
-            <span class="period">Jun. 2024 – Aug. 2024</span>
-          </div>
-          <ul class="timeline-content">
-            <li>Performed 30+ QA checks verifying data accuracy, ensuring reliable information for management</li>
-            <li>Constructed a bulletin covering 20+ compliance items across 263 countries for program coordinators</li>
-            <li>Led a team of 5 interns in building a capstone project and presenting to senior management</li>
-            <li>Onboarded 15+ accounts in Salesforce, building proficiency in CRM and insurance operations platforms</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="extracurricular" class="reveal">
-    <h2>Activities</h2>
-    <div class="section-body">
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <div class="timeline-header">
-            <h3>Grand Treasurer</h3>
-            <span class="company">Kappa Sigma Fraternity</span>
-            <span class="period">Sep. 2025 – Present</span>
-          </div>
-          <ul class="timeline-content">
-            <li>Constructed a zero-based financial budget for 40+ members across Fall '25 and Spring '26</li>
-            <li>Managed $40K+ in dues collection and accounts payable, maintaining accurate financial records</li>
-            <li>Implemented internal controls and approval processes to mitigate financial misappropriation and risk</li>
-            <li>Analyzed event cost structures to identify inefficiencies and reallocate capital to higher-ROI priorities</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-header">
-            <h3>Junior Equities Analyst</h3>
-            <span class="company">Raider Capital — Student Managed Fund</span>
-            <span class="period">Feb. 2024 – May 2025</span>
-          </div>
-          <ul class="timeline-content">
-            <li>Built 4 DCF and 3 Comps models to evaluate equity investments within a $250K fund</li>
-            <li>Conducted fundamental equity research using Bloomberg Terminal and WSJ to identify long candidates</li>
-            <li>Developed and co-presented stock pitches to fund leadership covering valuation, catalysts, and risk</li>
-            <li>Collaborated on a 5-analyst team to monitor portfolio holdings, price targets, and macroeconomic trends</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="education" class="reveal">
-    <h2>Education & Skills</h2>
-    <div class="section-body">
-
-      <div class="edu-section">
-        <h3>Education</h3>
-        <div class="edu-item">
-          <h4>Bachelor of Science in Finance</h4>
-          <p class="school">Rutgers Business School — New Brunswick, NJ</p>
-          <ul class="edu-details">
-            <li>GPA: 3.5 / 4.0</li>
-            <li>Expected Graduation: May 2027</li>
-            <li>Relevant Coursework: Investment Analysis, Corporate Finance, Financial Management, Operations Management, Management Information Systems</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="cert-section">
-        <h3>Certifications</h3>
-        <ul class="cert-list">
-          <li>Bloomberg Market Concepts (BMC)</li>
-          <li>Bloomberg Finance Fundamentals (BFF)</li>
-          <li>Financial Modeling and Valuation Analyst (FMVA)</li>
-          <li>Excel for Investment Professionals — LinkedIn</li>
-        </ul>
-      </div>
-
-      <div class="skills-section">
-        <h3>Technical Skills</h3>
-        <div class="skills-grid">
-          <div class="skill-category">
-            <h4>Financial Modeling & Taxation</h4>
-            <ul>
-              <li>Discounted Cash Flow (DCF) Modeling</li>
-              <li>Comparable Company Analysis (Comps)</li>
-              <li>Financial Statement Analysis</li>
-              <li>Tax Strategy, Loss Harvesting, and Tax Filing</li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <h4>Financial Tools</h4>
-            <ul>
-              <li>Bloomberg Terminal</li>
-              <li>Microsoft Excel: VBA, Macros, Pivot Tables</li>
-              <li>Salesforce CRM</li>
-              <li>Seeking Alpha / WSJ</li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <h4>Programming</h4>
-            <ul>
-              <li>HTML, CSS, JavaScript (Intermediate)</li>
-              <li>SQL & Python (Introductory)</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="interests" class="reveal">
-    <h2>Interests</h2>
-    <div class="section-body">
-      <ul class="interests-list">
-        <li>🎵 House, EDM, Indie, Classic Rock & Metal</li>
-        <li>🏋️ Bodybuilding, Hiking, Rugby</li>
-        <li>🎮 Strategy Games (Chess, Catan, CS:GO)</li>
-        <li>🐠 Fishkeeping (Saltwater & Freshwater)</li>
-        <li>🌿 Gardening</li>
+      <h4 id="starr-2024">Multinational Operations Intern <span class="when">Jun – Aug 2024</span></h4>
+      <ul>
+        <li>Built Excel formula models to reallocate <b>$3M</b> in premium to the correct reinsurers.</li>
+        <li>Led a team of 5 interns through a capstone project and presented it to senior management.</li>
+        <li>Onboarded 20 client accounts in Salesforce, entering and verifying account setup data.</li>
       </ul>
-    </div>
+    </article>
   </section>
 
-  <section id="contact" class="reveal">
-    <h2>Contact</h2>
-    <div class="section-body">
-      <div class="contact-grid">
-        <div class="contact-item">
-          <span class="contact-icon">📧</span>
-          <a href="mailto:sk2737@rutgers.edu">sk2737@rutgers.edu</a>
-        </div>
-        <div class="contact-item">
-          <span class="contact-icon">📱</span>
-          <a href="tel:+17329568916">(732) 956-8916</a>
-        </div>
-        <div class="contact-item">
-          <span class="contact-icon">💼</span>
-          <a href="https://www.linkedin.com/in/sujaykethineni" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-    </div>
+  <section id="projects">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Projects and leadership</h2>
+    <article id="sixflags">
+      <header>
+        <span class="logo"><img src="images/six-flags.png" alt=""></span>
+        <div><h3>13-week cash flow forecast: Six Flags</h3><p class="sub">Independent project, Excel and SEC filings</p></div>
+        <p class="when">Dec 2026</p>
+      </header>
+      <ul>
+        <li>Forecast 13 weeks of cash and liquidity from Six Flags’ 10-K and 10-Q filings.</li>
+        <li>Scheduled <b>$88M</b> in interest payments and projected cash falling from $268M to $102M by late December.</li>
+        <li>Stress tested 3 scenarios against a $75M cash minimum; the downside case needed up to $91M of revolver.</li>
+      </ul>
+    </article>
+    <article id="kappa">
+      <header>
+        <span class="logo"><img src="images/kappa-sigma.png" alt=""></span>
+        <div><h3>Kappa Sigma Fraternity</h3><p class="sub">Treasurer, Executive Committee</p></div>
+        <p class="when">Sep 2025 – Oct 2026</p>
+      </header>
+      <ul>
+        <li>Managed <b>$40K+</b> in dues and accounts payable, reconciling payments to the chapter ledger every month.</li>
+        <li>Built a zero-based budget for 40+ members and tracked actual spend against the plan.</li>
+        <li>Set up internal controls and a payment approval process to protect chapter funds.</li>
+      </ul>
+    </article>
+    <article id="raider">
+      <header>
+        <span class="logo"><img src="images/student-managed-fund.png" alt=""></span>
+        <div><h3>Raider Capital</h3><p class="sub">Junior Equities Analyst, student managed fund</p></div>
+        <p class="when">Sep 2023 – May 2024</p>
+      </header>
+      <ul>
+        <li>Built 4 DCF and 3 comps models to support long pitches for a <b>$250K</b> equity fund.</li>
+        <li>Monitored holdings, price targets and macroeconomic trends on a 5-analyst team.</li>
+      </ul>
+    </article>
   </section>
 
+  <section id="education">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Education and skills</h2>
+    <article id="rutgers">
+      <header>
+        <span class="logo"><img src="images/rutgers.png" alt=""></span>
+        <div><h3>Rutgers Business School</h3><p class="sub">Bachelor of Science in Finance, New Brunswick, NJ</p></div>
+        <p class="when">Expected May 2027</p>
+      </header>
+      <ul>
+        <li>GPA <b>3.5/4.0</b>, Dean’s List 2025–2026.</li>
+      </ul>
+    </article>
+    <dl>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Coursework</dt><dd><b>400 level:</b> Asset Pricing &amp; Portfolio Analysis, Corporate Finance, Fixed Income, Treasury Management</dd><dd><b>300 level:</b> Global Capital Markets, Investment Analysis, Operations Management</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-screen"/></svg>Software</dt><dd><ul class="tools"><li><img src="images/excel.png" alt="">Excel (VBA)</li><li><img src="images/bloomberg.png" alt="">Bloomberg</li><li><img src="images/salesforce.png" alt="">Salesforce</li><li><img src="images/powerpoint.png" alt="">PowerPoint</li><li><img src="images/claude.png" alt="">Claude Code</li></ul></dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Programming</dt><dd><ul class="tools"><li><img src="images/python.png" alt="">Python</li><li><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg>SQL</li><li><img src="images/html5.svg" alt="">HTML</li></ul></dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>Certifications</dt><dd><ul class="tools"><li><img src="images/cfi.png" alt="">CFI Financial Modeling &amp; Valuation Analyst</li><li><img src="images/bloomberg.png" alt="">Bloomberg Market Concepts &amp; Finance Fundamentals</li></ul></dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-cash"/></svg>Treasury skills</dt><dd>FX cash positioning, cash forecasting, liquidity analysis, reconciliation, cash reporting</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg>Clubs</dt><dd>Rutgers Finance Society, Investment Bankers of Rutgers, Rutgers Corporate Finance Society</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-fish"/></svg>Interests</dt><dd>Fishkeeping, gardening, hiking, chess</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Contact</h2>
+    <ul class="contact">
+      <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:sujay.kethineni@gmail.com">sujay.kethineni@gmail.com</a></li>
+      <li><img src="images/linkedin.png" alt=""><a href="https://www.linkedin.com/in/sujaykethineni" target="_blank" rel="noopener">linkedin.com/in/sujaykethineni</a></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Green Brook, NJ</li>
+    </ul>
+  </section>
 </main>
-
-<footer class="container">
-  <p>&copy; <span id="year"></span> Sujay Kethineni. All rights reserved.</p>
-</footer>
-
 </body>
 </html>
